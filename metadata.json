@@ -1,0 +1,6 @@
+{
+  "name": "Aanya — Romantic Voice Companion & Phone Assistant",
+  "description": "A warm, caring female voice companion with wake-word activation, romantic Hinglish conversation, smart phone controls, daily care tracking, and everyday tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
